@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
+
+:root {
+    --sb-green: #006241;
+    --sb-accent-green: #008248;
+    --sb-dark: #212121;
+    --sb-text-gray: #666666;
+}
+
+body {
+    font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: var(--sb-dark);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Navbar ---------- */
+.text-sb-green {
+    color: var(--sb-green) !important;
+}
+
+.nav-menu {
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 1.2px;
+    color: var(--sb-dark);
+}
+
+.nav-menu:hover,
+.find-store:hover {
+    color: var(--sb-accent-green) !important;
+}
+
+/* ---------- Hero ---------- */
+.hero-section {
+    background-image: linear-gradient(135deg, #e3a971 0%, #d48c48 100%);
+    color: #3d2314;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-section .container {
+    width: 100%;
+}
+
+.hero-title {
+    font-family: Georgia, 'Times New Roman', serif;
+    letter-spacing: 2px;
+}
+
+.product-img {
+    max-height: 320px;
+    object-fit: contain;
+    filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.2));
+    transition: transform 0.3s ease;
+}
+
+.product-img:hover {
+    transform: translateY(-5px);
+}
+
+.btn-dark:hover {
+    background-color: #000;
+}
+
+/* ---------- Footer ---------- */
+.social-link {
+    color: var(--sb-dark);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.social-link:hover {
+    background-color: #e0e0e0;
+    color: var(--sb-green);
+}
+
+.footer-link {
+    color: var(--sb-text-gray);
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: var(--sb-dark);
+    text-decoration: underline;
+}

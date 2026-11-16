@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks Indonesia</title>
+
+    <!-- Bootstrap (harus sebelum style.css supaya CSS kamu bisa menimpa) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css">
+    <!-- Font Awesome (ikon) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS buatan sendiri -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom shadow-sm sticky-top py-2">
+        <div class="container-fluid px-4">
+
+            <!-- Brand / Logo -->
+            <a class="navbar-brand" href="#">
+                <img src="assets/images/logo-starbucks.jpeg" alt="Starbucks Logo" height="52">
+            </a>
+
+            <!-- Tombol hamburger (muncul di bawah breakpoint lg) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav me-auto gap-lg-3 text-center text-lg-start">
+                    <li class="nav-item"><a class="nav-link nav-menu" href="#">COFFEE</a></li>
+                    <li class="nav-item"><a class="nav-link nav-menu" href="#">MENU</a></li>
+                    <li class="nav-item"><a class="nav-link nav-menu" href="#">COFFEEHOUSE</a></li>
+                    <li class="nav-item"><a class="nav-link nav-menu" href="#">RESPONSIBILITY</a></li>
+                    <li class="nav-item"><a class="nav-link nav-menu" href="#">STARBUCKS REWARDS</a></li>
+                    <li class="nav-item"><a class="nav-link nav-menu" href="#">DEWATA</a></li>
+                    <li class="nav-item"><a class="nav-link nav-menu" href="#">ABOUT US</a></li>
+                </ul>
+
+                <a href="#" class="nav-link fw-bold text-sb-green text-center text-lg-start find-store">
+                    <i class="fa-solid fa-location-dot me-2"></i>Find A Store
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <main class="hero-section py-5">
+        <div class="container py-lg-4">
+            <div class="row align-items-center">
+
+                <!-- Teks -->
+                <div class="col-lg-6 text-center mb-5 mb-lg-0">
+                    <h2 class="fw-bold fs-3">WELCOME TO</h2>
+                    <h1 class="hero-title display-5 fw-bold mb-3">Pumpkin Spice Season</h1>
+                    <p class="fw-semibold">
+                        Rediscover the sweet, warming flavors of autumn with our classic
+                        Pumpkin Spice Latte topped with whipped cream and a light dusting of pumpkin spice blend.
+                    </p>
+                    <p class="fw-semibold">
+                        Or, try something new with our Pumpkin Cream Cold Brew, for a
+                        refreshing chilled take on a classic, topped with a delicious cold foam.
+                    </p>
+                    <a href="#" class="btn btn-dark btn-lg px-4 mt-2">Order Now</a>
+                </div>
+
+                <!-- Produk -->
+                <div class="col-lg-6">
+                    <div class="row g-3 align-items-end text-center">
+                        <div class="col-6">
+                            <img src="assets/images/cold-brew.png" class="img-fluid product-img"
+                                alt="Pumpkin Cream Cold Brew">
+                            <div class="fw-bold small mt-3">Pumpkin Cream Cold Brew</div>
+                        </div>
+                        <div class="col-6">
+                            <img src="assets/images/spice-latte.png" class="img-fluid product-img"
+                                alt="Pumpkin Spice Latte">
+                            <div class="fw-bold small mt-3">Pumpkin Spice Latte</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="bg-light border-top py-5">
+        <div class="container px-lg-4">
+
+            <!-- Sosial media -->
+            <div class="d-flex justify-content-center justify-content-md-start gap-3 mb-5 fs-4">
+                <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+
+            <!-- Kolom link -->
+            <div class="row">
+                <div class="col-6 col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">ABOUT US</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="footer-link">Our Heritage</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Pressroom</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Our Company</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Career Center</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Newsroom</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">CUSTOMER SERVICE</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="footer-link">Frequently Asked Questions</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Store Locator</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">For Partners</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">CERTIFICATION</h5>
+                    <div class="d-flex align-items-center gap-3">
+                        <img src="assets/images/iso.png" alt="ISO" height="45">
+                        <img src="assets/images/halal.png" alt="Halal" height="45">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Legal & copyright -->
+            <div class="border-top pt-4 mt-3 small text-secondary">
+                <div class="d-flex flex-wrap gap-3 mb-2">
+                    <a href="#" class="footer-link">Privacy Statement</a>
+                    <a href="#" class="footer-link">Terms of Use</a>
+                    <a href="#" class="footer-link">Site Map</a>
+                    <a href="#" class="footer-link">Cookie Preferences</a>
+                </div>
+                <p class="fw-semibold mb-0">&copy; 2026 Starbucks Coffee Company. All rights reserved.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS (wajib untuk navbar hamburger) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
